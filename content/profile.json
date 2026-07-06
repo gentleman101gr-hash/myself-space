@@ -1,0 +1,14 @@
+{
+  "name": "Your Name",
+  "handle": "@yourhandle",
+  "tagline": "This is my space. My center of truth.",
+  "bio": "I post here first. Everything else is a copy.",
+  "avatar": "",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/yourhandle" },
+    { "label": "X / Twitter", "url": "https://x.com/yourhandle" },
+    { "label": "Instagram", "url": "https://instagram.com/yourhandle" },
+    { "label": "YouTube", "url": "https://youtube.com/@yourhandle" },
+    { "label": "Email", "url": "mailto:you@example.com" }
+  ]
+}
