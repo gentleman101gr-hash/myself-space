@@ -9,7 +9,7 @@ own copy. Your instance is 100% yours: your domain, your files, your data.
 
 ## One-click deploy
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fgentleman101gr-hash%2Fmyself&project-name=myself&repository-name=myself)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fgentleman101gr-hash%2Fmyself-space&project-name=myself&repository-name=myself)
 
 This clones the repo to your own GitHub account and deploys it to your own
 Vercel account, free. Then edit the two files below in your copy and every
